@@ -1,0 +1,138 @@
+<!doctype html>
+<!-- William McAlhaney | 11/22/2026 -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>HVAC Systems and Controls | Heating and Cooling</title>
+    <meta name="description" content="Learn how heating, cooling, and building controls work together, and watch a short introduction to HVAC equipment.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-home.min.css">
+</head>
+<body>
+    <!-- Responsive Bootstrap navigation -->
+    <nav class="navbar navbar-expand-md navbar-dark site-nav" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand font-weight-bold" href="index.html">HVAC Systems</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse"
+                    data-target="#hvacNavigation" aria-controls="hvacNavigation"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="hvacNavigation">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item active"><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="basics.html">HVAC Basics</a></li>
+                    <li class="nav-item"><a class="nav-link" href="controls.html">HVAC Controls</a></li>
+                    <li class="nav-item"><a class="nav-link" href="control-guide.html">Control Guide</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About / Documentation</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bootstrap jumbotron -->
+    <header class="jumbotron jumbotron-fluid hvac-hero text-center mb-0 py-5">
+        <div class="container">
+            <h1 class="font-weight-bold mb-3">HVAC Systems and Controls</h1>
+            <p class="lead mb-0">Learning the Basics of Heating, Cooling, and Controls</p>
+        </div>
+    </header>
+
+    <!-- Bootstrap grid stacks on mobile and displays two columns from tablet width -->
+    <main class="container py-4 py-lg-5">
+        <section class="row align-items-center mb-4" aria-labelledby="welcome-title">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h2 id="welcome-title">Welcome</h2>
+                <p>This website provides basic information about HVAC
+                    systems, equipment, and controls.</p>
+
+                <p>Topics include heating, cooling, thermostats,
+                    sensors, and HVAC direct digital controls.</p>
+
+                <p>The site will continue to grow as I learn more HTML,
+                    CSS, and web design throughout the semester.</p>
+
+                <p>HVAC helps keep buildings comfortable year-round.
+                    &#10052;</p>
+            </div>
+            <div class="col-md-6">
+                <figure>
+                    <img src="images/Hvac.jpg" alt="Outdoor HVAC equipment with fans and piping" class="img-fluid rounded">
+                    <figcaption class="figure-caption mt-2">Outdoor equipment is one part of a complete HVAC system.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="row" aria-label="Explore and learn">
+            <div class="col-md-4 mb-4 mb-md-0">
+                <div class="explore-panel rounded p-3 p-lg-4">
+                    <h2 class="h4">Explore the Website</h2>
+                    <ul class="pl-3 mb-0">
+                        <li><a href="basics.html">Learn about HVAC equipment.</a></li>
+                        <li><a href="controls.html">Explore HVAC controls.</a></li>
+                        <li><a href="about.html">Read about this project.</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-8">
+                <h2 class="h4" id="hvac-video-title">HVAC Basics Video</h2>
+                <details class="mb-3">
+                    <summary>Read the video transcript</summary>
+                    <p><strong>Heating and cooling.</strong> Outdoor HVAC equipment with fans and piping.
+                       HVAC stands for heating, ventilation, and air conditioning.
+                       Heating and cooling help maintain indoor comfort.</p>
+                    <p><strong>Ventilation.</strong> A residential HVAC installation.
+                       Ventilation brings in outdoor air and helps remove stale indoor air.
+                       Filters capture particles as air moves through the system.</p>
+                    <p><strong>Thermostats and sensors.</strong> HVAC control equipment.
+                       A thermostat compares the room temperature to the desired temperature.
+                       Sensors provide readings that help controllers operate the equipment.</p>
+                </details>
+                <video class="w-100 rounded" controls preload="metadata" poster="media/hvac-poster.jpg"
+                       aria-labelledby="hvac-video-title">
+                    <source src="media/hvac.mp4" type="video/mp4">
+                    <source src="media/hvac.webm" type="video/webm">
+                    <track src="media/captions.vtt" kind="captions"
+                           srclang="en" label="English Captions">
+                    <track src="media/descriptions.vtt" kind="descriptions"
+                           srclang="en" label="English Descriptions">
+                    <p>Your browser does not support embedded video.
+                       <a href="media/hvac.mp4">Download the HVAC basics video</a>.
+                    </p>
+                </video>
+            </div>
+        </section>
+    </main>
+
+    <aside class="container d-md-none text-center pb-3" aria-label="Sample project contact">
+        <p class="mb-1"><a href="tel:+17195550100">Call (719) 555-0100</a></p>
+        <p class="small mb-0">This is a sample number for this class project.</p>
+    </aside>
+
+    <!-- Copyright and sample project email -->
+    <footer class="site-footer text-white text-center p-4">
+        <p class="mb-2">&copy; Copyright 2026. William McAlhaney.
+            All Rights Reserved.</p>
+        <p class="mb-2">
+            Project email:
+            <a class="text-white" href="mailto:hvacproject@example.com">
+                hvacproject@example.com
+            </a>
+            (sample address)
+        </p>
+        <div class="footer-social-links" role="group" aria-label="Social media">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener">
+                <img src="images/facebook.png" width="32" height="32" alt="Facebook">
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener">
+                <img src="images/linkedin.png" width="32" height="32" alt="LinkedIn">
+            </a>
+        </div>
+    </footer>
+
+    <script src="vendor/jquery.slim.min.js"></script>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+</body>
+</html>
