@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!--
+    Student Name: William McAlhaney
+    File Name: controls.html
+    Date: 10/30/2026
+-->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/styles.min.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Roboto+Slab:wght@700&amp;display=swap" rel="stylesheet">
+    <title>HVAC Controls | Thermostats, Sensors, and DDC</title>
+    <meta name="description" content="Learn how thermostats, sensors, and direct digital controls monitor indoor conditions and manage HVAC equipment.">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div id="container">
+
+    <!-- Website name and slogan -->
+    <header>
+        <h1>HVAC Systems and Controls</h1>
+        <h2 class="tablet-desktop">Learning the Basics of Heating, Cooling, and Controls</h2>
+    </header>
+
+    <!-- Navigation links organized as an unordered list -->
+    <nav aria-label="Main navigation">
+        <button class="menu-toggle" type="button" aria-controls="nav-links"
+                aria-expanded="false" aria-label="Open navigation menu">
+            <span class="hamburger" aria-hidden="true">&#9776;</span>
+            <span>Menu</span>
+        </button>
+        <ul id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="basics.html">HVAC Basics</a></li>
+            <li><a href="controls.html">HVAC Controls</a></li>
+            <li><a href="control-guide.html">Control Guide</a></li>
+            <li><a href="about.html">About / Documentation</a></li>
+        </ul>
+    </nav>
+
+    <!-- Controls information and a responsive image -->
+    <main>
+        <section id="controls">
+
+            <h2>HVAC Controls</h2>
+
+            <p>Controls help HVAC equipment respond to changing
+                conditions and maintain indoor comfort.</p>
+
+            <h3>Equipment Monitoring and Protection</h3>
+
+            <figure>
+                <img src="images/HVAC-controls.jpg" alt="Pressure gauges and protective switches on refrigeration equipment" class="controls-image">
+                <figcaption>Pressure gauges and protective switches support equipment monitoring.</figcaption>
+            </figure>
+
+            <p>This picture shows pressure gauges and protective
+                switches on refrigeration equipment. It provides
+                an example of equipment monitoring and protection.</p>
+
+            <h3>Common Control Components</h3>
+
+            <ul>
+                <li>Thermostats allow users to select a temperature.</li>
+                <li>Sensors measure conditions such as temperature
+                    and pressure.</li>
+                <li>Controllers use information to determine
+                    equipment operation.</li>
+                <li>Actuators move devices such as valves and dampers.</li>
+            </ul>
+
+            <h3>HVAC Direct Digital Controls</h3>
+
+            <p>HVAC direct digital controls use digital controllers
+                to monitor inputs and operate equipment outputs.
+                This is an area I want to continue learning about.</p>
+
+            <h3>A Simple Control Sequence</h3>
+
+            <ol>
+                <li>A sensor measures the current temperature.</li>
+                <li>A controller compares the temperature
+                    with the setpoint.</li>
+                <li>The controller sends an output signal
+                    according to its programmed sequence.</li>
+            </ol>
+
+        </section>
+    </main>
+
+    <!-- Sample telephone link for the mobile design exercise -->
+    <aside class="project-contact mobile" aria-label="Sample project contact">
+        <p><a class="tel-link" href="tel:+17195550100">Call (719) 555-0100</a></p>
+        <p>This is a sample number for this class project.</p>
+    </aside>
+
+    <!-- Copyright and sample project email -->
+    <footer>
+        <p>&copy; Copyright 2026. William McAlhaney.
+            All Rights Reserved.</p>
+        <p>
+            Project email:
+            <a href="mailto:hvacproject@example.com">
+                hvacproject@example.com
+            </a>
+            (sample address)
+        </p>
+        <div class="footer-social-links" role="group" aria-label="Social media">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener">
+                <img src="images/facebook.png" width="32" height="32" alt="Facebook">
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener">
+                <img src="images/linkedin.png" width="32" height="32" alt="LinkedIn">
+            </a>
+        </div>
+    </footer>
+
+    </div>
+</body>
+</html>

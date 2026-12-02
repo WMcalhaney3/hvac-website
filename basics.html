@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<!--
+    Student Name: William McAlhaney
+    File Name: basics.html
+    Date: 10/30/2026
+-->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/styles.min.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Roboto+Slab:wght@700&amp;display=swap" rel="stylesheet">
+    <title>HVAC Basics | Heating and Cooling Equipment</title>
+    <meta name="description" content="Explore basic heating, cooling, and ventilation equipment, including central air conditioning and ductless mini-split systems.">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div id="container">
+
+    <!-- Website name and slogan -->
+    <header>
+        <h1>HVAC Systems and Controls</h1>
+        <h2 class="tablet-desktop">Learning the Basics of Heating, Cooling, and Controls</h2>
+    </header>
+
+    <!-- Navigation links organized as an unordered list -->
+    <nav aria-label="Main navigation">
+        <button class="menu-toggle" type="button" aria-controls="nav-links"
+                aria-expanded="false" aria-label="Open navigation menu">
+            <span class="hamburger" aria-hidden="true">&#9776;</span>
+            <span>Menu</span>
+        </button>
+        <ul id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="basics.html">HVAC Basics</a></li>
+            <li><a href="controls.html">HVAC Controls</a></li>
+            <li><a href="control-guide.html">Control Guide</a></li>
+            <li><a href="about.html">About / Documentation</a></li>
+        </ul>
+    </nav>
+
+    <!-- Equipment information, responsive images, and lists -->
+    <main>
+        <section id="basics">
+
+            <h2>HVAC Basics</h2>
+
+            <p>HVAC stands for heating, ventilation, and air
+                conditioning. These systems help control indoor
+                temperature and move air through buildings.</p>
+
+            <!-- Equipment topics become columns on wider viewports. -->
+            <div class="content-columns">
+                <article class="content-card">
+            <h3>Residential Equipment</h3>
+
+            <figure>
+                <img src="images/Resi-HVAC.jpg" alt="A row of outdoor air conditioning units beside a building" class="equipment-image">
+                <figcaption>Outdoor air conditioning equipment beside a building.</figcaption>
+            </figure>
+
+            <p>Homes use different types of equipment for heating
+                and cooling. The equipment depends on the building
+                and the system design.</p>
+
+            <!-- Unordered list of equipment types -->
+            <ul>
+                <li>Furnaces provide heat.</li>
+                <li>Air conditioners provide cooling.</li>
+                <li>Heat pumps can provide heating and cooling.</li>
+                <li>Fans move air through the system.</li>
+            </ul>
+
+                </article>
+                <article class="content-card">
+            <h3>Ductless Systems</h3>
+
+            <figure>
+                <img src="images/MS-HVAC.jpg" alt="An outdoor mini-split unit installed beside a wall" class="equipment-image">
+                <figcaption>An outdoor unit used with a ductless mini-split system.</figcaption>
+            </figure>
+
+            <p>A ductless mini-split connects an outdoor unit to
+                one or more indoor units. It can serve spaces
+                without a traditional duct system.</p>
+
+                </article>
+                <article class="content-card">
+            <h3>Three Parts of HVAC</h3>
+
+            <!-- Description list of HVAC terms -->
+            <dl>
+                <dt>Heating</dt>
+                <dd>Adds heat to maintain a comfortable indoor temperature.</dd>
+
+                <dt>Ventilation</dt>
+                <dd>Exchanges indoor and outdoor air.</dd>
+
+                <dt>Air Conditioning</dt>
+                <dd>Removes heat from indoor spaces.</dd>
+            </dl>
+
+                </article>
+            </div>
+
+            <p>
+                <a href="controls.html">
+                    Next, learn how controls help operate HVAC equipment.
+                </a>
+            </p>
+
+        </section>
+
+        <!-- Chapter 8: three columns and six data rows; table remains visible on phones. -->
+        <section aria-labelledby="equipment-table-heading">
+            <h2 id="equipment-table-heading">HVAC Equipment at a Glance</h2>
+            <p id="table-help">Compare common equipment and controls. On a small screen, scroll the table sideways if needed.</p>
+            <div class="table-scroll" role="region" aria-labelledby="equipment-table-heading" tabindex="0">
+                <table aria-describedby="table-help">
+                    <caption>Common HVAC equipment and its purpose</caption>
+                    <thead>
+                        <tr><th scope="col">Equipment</th><th scope="col">Purpose</th><th scope="col">System Role</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Furnace</th><td>Adds heat to indoor air</td><td>Heating</td></tr>
+                        <tr><th scope="row">Air conditioner</th><td>Removes heat from indoor air</td><td>Cooling</td></tr>
+                        <tr><th scope="row">Heat pump</th><td>Moves heat for heating or cooling</td><td>Heating and cooling</td></tr>
+                        <tr><th scope="row">Supply fan</th><td>Moves air through ducts</td><td>Air circulation</td></tr>
+                        <tr><th scope="row">Thermostat</th><td>Compares room temperature with the setpoint</td><td>Temperature control</td></tr>
+                        <tr><th scope="row">Damper actuator</th><td>Moves a damper to adjust airflow</td><td>Airflow control</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sample telephone link for the mobile design exercise -->
+    <aside class="project-contact mobile" aria-label="Sample project contact">
+        <p><a class="tel-link" href="tel:+17195550100">Call (719) 555-0100</a></p>
+        <p>This is a sample number for this class project.</p>
+    </aside>
+
+    <!-- Copyright and sample project email -->
+    <footer>
+        <p>&copy; Copyright 2026. William McAlhaney.
+            All Rights Reserved.</p>
+        <p>
+            Project email:
+            <a href="mailto:hvacproject@example.com">
+                hvacproject@example.com
+            </a>
+            (sample address)
+        </p>
+        <div class="footer-social-links" role="group" aria-label="Social media">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener">
+                <img src="images/facebook.png" width="32" height="32" alt="Facebook">
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener">
+                <img src="images/linkedin.png" width="32" height="32" alt="LinkedIn">
+            </a>
+        </div>
+    </footer>
+
+    </div>
+</body>
+</html>
